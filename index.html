@@ -30,6 +30,12 @@ a:hover{text-decoration:underline}
 h1{font-size:2.3rem;font-weight:600;margin:0 0 4px;letter-spacing:-.01em;line-height:1.2}
 .sub{color:var(--muted);margin:0 0 18px}
 .top p{margin:0 0 12px}
+.top .info p:not(.sub){
+  text-align:justify;
+  text-justify:inter-word;
+  hyphens:auto;
+  -webkit-hyphens:auto;
+}
 .links{margin-top:14px;font-size:.98rem}
 .links a+a::before{content:"/";color:var(--muted);margin:0 10px}
 
